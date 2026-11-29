@@ -10,7 +10,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/), e
 
 ### Adicionado
 
-- **Estrutura completa do curso**: 16 módulos progressivos (00 a 15), do Linux essencial ao SRE Toolkit
+- **Estrutura do curso**: módulos progressivos do Linux essencial à automação de produção
 - **Headers profissionais padronizados** em todos os scripts — autor, licença, uso, códigos de saída, exemplos, dependências
 - **Templates reutilizáveis**: `header-profissional.sh`, `alias.sh`, `script-producao.sh`
 - **Modo estrito** (`set -Eeuo pipefail`) em todos os scripts de produção
@@ -22,31 +22,32 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/), e
 - **CI/CD com GitHub Actions**: ShellCheck, `bash -n`, BATS tests, validação de estrutura, conventional commits
 - **Validação de estrutura** automática por módulo (README, exemplos, exercícios)
 
-### Módulos Implementados
+### Módulos Publicados (no GitHub)
+
+Apenas os módulos abaixo estão publicados no repositório remoto (`origin/main`):
 
 #### Parte 1: Fundamentos
 - **Módulo 00** — Linux Essencial: navegação, arquivos, permissões, pipes, redirecionamentos
 - **Módulo 01** — Primeiro Script: shebang, execução, variáveis básicas
 - **Módulo 02** — Variáveis e Parâmetros: expansão, arrays, parâmetros posicionais, especiais
-- **Módulo 03** — Testes e Operadores: `[ ]`, `[[ ]]`, operadores de string/numérico/arquivo
 
-#### Parte 2: Controle de Fluxo
-- **Módulo 04** — Decisão: if/elif/else, case, operadores lógicos
-- **Módulo 05** — Laços: for, while, until, break/continue, IFS
-- **Módulo 06** — Funções: escopo, variáveis locais, retorno, recursão
-- **Módulo 07** — Menus e Entrada: select, read, getopts, menus interativos
+### Módulos em Desenvolvimento (apenas localmente)
 
-#### Parte 3: Texto e Robustez
-- **Módulo 08** — Processamento de Texto: grep, sed, awk, pipelines complexos
-- **Módulo 09** — Arrays e Expansões: arrays associativos, manipulação de strings, parameter expansion
-- **Módulo 10** — Scripts de Produção: idempotência, lockfiles, config files, validação rigorosa
+Os módulos abaixo estão desenvolvidos localmente mas **não publicados** no GitHub:
 
-#### Parte 4: Infraestrutura e SRE
-- **Módulo 11** — Admin de Servidores: disco, usuários, processos, backup rotativo, systemd
-- **Módulo 12** — Agendamento e Serviços: cron, systemd timers, unidades, logging
-- **Módulo 13** — Observabilidade: healthchecks, análise de logs, alertas, métricas
-- **Módulo 14** — AWS CLI, jq, Terraform: inventário, drift detection, automação cloud
-- **Módulo 15** — Projeto Final (SRE Toolkit): CLI unificado com comandos backup/aws/drift/healthcheck/logs/terraform
+- Módulo 03 — Testes e Operadores
+- Módulo 04 — Decisão
+- Módulo 05 — Laços
+- Módulo 06 — Funções
+- Módulo 07 — Menus e Entrada
+- Módulo 08 — Processamento de Texto
+- Módulo 09 — Arrays e Expansões
+- Módulo 10 — Scripts de Produção
+- Módulo 11 — Admin de Servidores
+- Módulo 12 — Agendamento e Serviços
+- Módulo 13 — Observabilidade
+- Módulo 14 — AWS CLI, jq, Terraform
+- Módulo 15 — Projeto Final (SRE Toolkit)
 
 ### Corrigido
 
@@ -54,7 +55,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/), e
 - **SC2316**: `export readonly` corrigido para declarações separadas em `templates/alias.sh`
 - **SC2155**: Declare e assign de `SCRIPT_DIR` separados em `templates/header-profissional.sh`
 - **Bug em aliases**: `&` trocado por `&&` em aliases de log tailing
-- **README.md**: Status dos módulos corrigido — todos mostram "Completo" agora
+- **README.md**: Status dos módulos ajustado — apenas 00, 01 e 02 mostram "Publicado"
 
 ### Documentação
 
