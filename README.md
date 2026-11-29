@@ -107,6 +107,25 @@ Este repositório contém o **curso de Shell Script (Bash)**. Os arquivos em `do
 
 ---
 
+
+## Para profissionais seniores: arquitetura de referência
+
+Se você usa shell script em produção e quer entender **por que** este repositório foi
+montado dessa forma, leia [`ARQUITETURA.md`](ARQUITETURA.md).
+
+O documento registra as decisões de design — modo estrito (`set -Eeuo pipefail`),
+`trap` de limpeza, estrutura de pastas, cabeçalho obrigatório e convenções de
+nomenclatura — para que o curso funcione também como modelo replicável por times
+de infraestrutura e SRE.
+
+### Exemplo de integração entre módulos publicados
+
+O script [`exemplos/integracao/verifica-disco.sh`](exemplos/integracao/verifica-disco.sh)
+combina padrões dos módulos 00, 01 e 02 (os publicados no GitHub) em um único
+script de rotina: verifica uso de disco, retorna códigos de saída explícitos e
+aceita parâmetro com valor padrão. Útil como ponto de partida para automações
+reais que precisam de modo estrito, `trap` de sinais e comportamento previsível.
+
 ## Qualidade e CI — O Que Roda Automático
 
 Este repositório tem GitHub Actions que validam **todo push**:
